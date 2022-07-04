@@ -1,8 +1,7 @@
 ## 不定期更新
 
-### 洛杉矶1：us3.free4444.xyz 端口：443 密码： dongtaiwang.com 加密方式：none 协议：auth_chain_a 混淆：tls1.2_ticket_auth
+### 洛杉矶1： ssrfree3.free4444.xyz 端口：33222 密码： dongtaiwang.com 加密方式： none 协议：auth_chain_a 混淆：tls1.2_ticket_auth
 
-### 洛杉矶2：lg1.free4444xyz 端口：443 密码：dongtaiwang.com 加密方式：none 协议：auth_chain_a 混淆：tls1.2_ticket_auth
 
 感谢您的支持与赞助
 资源来之不易，如果帮助到了你，希望能够得到你的赞助。网站运行需要你们的支持，感谢大家  “打赏”辛苦费。几块钱，您去不了美国，也到不了意大利。您的打赏，是我们持续更新的动力，谢谢！
@@ -38,10 +37,15 @@ H*L:  1元（2020-08-21）
 *β:  5元（2018-08-13）
 
 *寒:  5元（2020-8-22）
+
 爱*阿俊:  5元（2020-9-1）
+
 T*g:  3元（2020-9-7）
+
 兰*兰:  3元（2020-10-9）
+
 厚*物-*航:  0.01元（2020-10-11）
+
 Shie*07:  5元（2020-10-9）
 
 ![](https://www.huyijob.com/source/plugin/cack_zanzhuwomen/images/wx.jpg)
