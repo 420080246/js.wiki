@@ -1,5 +1,5 @@
 ## 不定期更新
-
+SSR节点：
 ### 洛杉矶1： ssrfree3.free4444.xyz 端口：33222 密码： dongtaiwang.com 加密方式： none 协议：auth_chain_a 混淆：tls1.2_ticket_auth
 
 
